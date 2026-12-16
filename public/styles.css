@@ -1,0 +1,136 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 12px;
+	background: #fff;
+	font: 16px system-ui, sans-serif;
+}
+
+button, input, select {
+	font: inherit;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+}
+
+button:hover, select:hover {
+	border: 1px solid #444444;
+	background-color: #9c9c9c;
+}
+
+.app-shell {
+	max-width: 1000px;
+	margin: auto;
+}
+
+.topbar {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #aaa;
+}
+
+.brand {
+	color: #176a38;
+	font-size: 30px;
+	font-weight: 800;
+	text-decoration: none;
+}
+
+.main-nav {
+	display: flex;
+	gap: 6px;
+}
+
+.nav-link.active {
+	background: #176a38;
+	color: white;
+}
+
+.notice:not(:empty) {
+	margin: 8px 0;
+	padding: 6px;
+	background: #eee;
+}
+
+h1 {
+	margin: 12px 0;
+	font-size: 24px;
+}
+
+.location-grid, .item-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.location-card, .item-card {
+	padding: 8px;
+	border: 1px solid #aaa;
+}
+
+.location-card, .item-heading, .item-controls {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.search-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: end;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.item-controls {
+	justify-content: flex-start;
+	margin: 8px 0;
+}
+
+.item-controls span {
+	margin-left: auto;
+}
+
+dialog {
+	width: min(580px, calc(100% - 24px));
+	max-height: 90vh;
+	padding: 12px;
+}
+
+.editor-form, .form-grid {
+	display: grid;
+	gap: 10px;
+}
+
+.form-field, .form-field label {
+	display: grid;
+	gap: 3px;
+}
+
+.form-field input, .form-field select {
+	width: 100%;
+}
+
+.dialog-heading, .dialog-actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+@media (max-width: 500px) {
+	body {
+		padding: 8px;
+	}
+
+	.topbar {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+}
