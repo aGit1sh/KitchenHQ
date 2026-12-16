@@ -194,6 +194,4 @@ A grid of all items that are either low in stock or are expired.
 * Each state-changing handler mutates the in-memory Inventory and then rewrites the complete JSON file. If the write fails, the handler returns an error but does reverse the already-applied in-memory change; the current process can therefore show a change that was not persisted. Fixing this could involve writing the JSON to a different file, transferring existing JSON over, then moving the new files content to inventory.json and deleting the temporary file. 
 
 ## Demo Video
-[Video file](/resources/Project%20Demo.mov) This might be slightly over the time limit, because I was't able to crop the end. The google vid should be just under, as required. 
-
 [Google Vid](https://docs.google.com/videos/d/1EtcfC4JzzkyjUOaAckwszm0emFu1bc8X3fmsSlfQkzQ/play?usp=sharing) in case the file doesn't work
